@@ -12,7 +12,7 @@
       </button>
       <div class="logo">
         <span class="logo-dot" />
-        PULSE
+       CRYPTO PULSE
       </div>
     </div>
 
